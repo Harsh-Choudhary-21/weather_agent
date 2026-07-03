@@ -1,5 +1,5 @@
 .venv
 .qodo
-__pyacache__
+__pycache__
 .env
 /docs

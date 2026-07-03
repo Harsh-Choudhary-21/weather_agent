@@ -1,6 +1,10 @@
 from pathlib import Path
+import os
+from dotenv import load_dotenv
 
-OPENROUTER_API_KEY = "<YOUR_OPENROUTER_API_KEY>"
+load_dotenv
+
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 OPENROUTER_URL = "https://openrouter.ai/v1/chat/completions"
 OPENROUTER_MODEL = "nvidia/nemotron-3-super"
 
